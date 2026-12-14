@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-phase="day">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Presence — Personal MVP</title>
+  <meta name="description" content="Embodied training for how you show up in a room: body, breath, voice, and connection." />
+  <meta name="theme-color" content="#F4F1EA" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300..600&family=Hanken+Grotesk:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <main id="view" aria-live="polite">
+      <p class="muted">Opening Presence…</p>
+    </main>
+  </div>
+
+  <nav class="tabs" id="tabs" aria-label="Main navigation" hidden>
+    <div class="tabs-inner">
+      <button type="button" data-nav="today">
+        <span>Today</span>
+        <span class="tab-dot"></span>
+      </button>
+      <button type="button" data-nav="rooms">
+        <span>Before a room</span>
+        <span class="tab-dot"></span>
+      </button>
+      <button type="button" data-nav="practice">
+        <span>Practice</span>
+        <span class="tab-dot"></span>
+      </button>
+      <button type="button" data-nav="proof">
+        <span>Proof &amp; shape</span>
+        <span class="tab-dot"></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="sheetRoot"></div>
+
+  <script src="./aura.js"></script>
+  <script src="./sensors.js"></script>
+  <script src="./activities.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

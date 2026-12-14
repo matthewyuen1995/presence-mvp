@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="fire" cx="62%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#F2614D" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F2614D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="water" cx="34%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#3866DB" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#3866DB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="earth" cx="52%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#E6AE33" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E6AE33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="air" cx="46%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#80CC99" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#80CC99" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#F4F1EA"/>
+  <circle cx="128" cy="128" r="96" fill="url(#air)"/>
+  <circle cx="128" cy="128" r="96" fill="url(#fire)"/>
+  <circle cx="128" cy="128" r="96" fill="url(#water)"/>
+  <circle cx="128" cy="128" r="96" fill="url(#earth)"/>
+  <circle cx="128" cy="128" r="44" fill="#F4F1EA" fill-opacity="0.78"/>
+</svg>

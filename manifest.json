@@ -1,0 +1,61 @@
+{
+  "name": "Presence",
+  "short_name": "Presence",
+  "description": "Embodied training for how you show up in a room: body, breath, voice, and connection.",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#F4F1EA",
+  "orientation": "portrait",
+  "categories": ["health", "lifestyle", "productivity"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Before a room reset",
+      "short_name": "Room reset",
+      "description": "Quick situational reset before a meeting, speech, or 1-on-1",
+      "url": "./?tab=rooms",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "15-second voice & posture read",
+      "short_name": "15s read",
+      "description": "Measure your voice and stillness shift on-device",
+      "url": "./?action=reread",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "2-second pause voice tuner",
+      "short_name": "Voice tuner",
+      "description": "Live microphone silence gate and downward landing drill",
+      "url": "./?tab=voicelab",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
